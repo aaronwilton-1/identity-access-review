@@ -1,0 +1,9 @@
+employee_id,full_name,department,job_title,status,termination_date
+E001,Priya Shah,Finance,Financial Analyst,active,
+E002,Marcus Lee,Marketing,Marketing Coordinator,terminated,2026-08-15
+E003,Aisha Mohammed,IT,Systems Administrator,active,
+E004,Daniel Kim,Finance,Accounts Payable Clerk,active,
+E005,Sofia Rossi,HR,HR Generalist,active,
+E006,James Okafor,Finance,Finance Manager,terminated,2026-06-30
+E007,Emily Chen,Marketing,Social Media Specialist,active,
+E008,Ryan Patel,IT,Help Desk Technician,active,

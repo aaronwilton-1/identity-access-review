@@ -1,0 +1,10 @@
+username,employee_id,enabled,last_logon,groups
+pshah,E001,True,2026-11-12,Finance Users
+mlee,E002,False,2026-08-14,Marketing Users
+amohammed,E003,True,2026-11-13,IT Staff;Domain Admins
+dkim,E004,True,2026-11-10,Finance Users
+srossi,E005,True,2026-11-12,HR Users
+jokafor,E006,True,2026-06-29,Finance Users;Finance Approvers
+echen,E007,True,2026-05-20,Marketing Users
+rpatel,E008,True,2026-11-13,IT Staff;Help Desk;Domain Admins
+tempadmin,E099,True,2026-10-02,IT Staff;Domain Admins

@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Excel lock files created while findings.xlsx is open
+~$*.xlsx
+
+# Personal study notes (not part of the project)
+study-guide/
